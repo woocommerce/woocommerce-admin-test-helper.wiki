@@ -1,0 +1,3 @@
+- [Update option](https://github.com/woocommerce/woocommerce-admin-test-helper/wiki/Update-option)
+- [Admin notifications](https://github.com/woocommerce/woocommerce-admin-test-helper/wiki/Admin-notifications)
+- [Tools](https://github.com/woocommerce/woocommerce-admin-test-helper/wiki/Tools)
