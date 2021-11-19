@@ -12,3 +12,4 @@ There you will find tools to:
 * Run the `wc_admin_daily` cron manually.
 * Delete all products.
 * Run all cron jobs manually.
+* Disable WooCommerce emails.
